@@ -110,6 +110,5 @@ Responsável: Leonardo R Mendes
 Testes automatizados foram incluídos para verificar o correto funcionamento de funcionalidades centrais do sistema.
 
 #### Funcionalidades implementadas:
-- Testes de integração com Capybara
-- Testes unitários de lógica de negócio
+- Testes de integração e testes unitários de lógica de negócio
 - Validação de criação de formulários, templates e avaliação de usuários
